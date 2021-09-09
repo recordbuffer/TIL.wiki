@@ -7,9 +7,16 @@ Welcome to the TIL wiki!
 ### Category
 + Algorithm
 + CSS
+  + [기본 개념 정리](https://github.com/recordbuffer/TIL/tree/main/CSS)
+    + CSS 작성방법
+    + 레이아웃 1
+    + 레이아웃 2
+    + 선택자
+    + animation 효과
+  + [네비게이션 메뉴 구현 실습](https://github.com/recordbuffer/TIL/blob/main/CSS/navigation.html)
 + DB
-  + 개념 정리
-    + [DDL](DB/DDL.txt)
+  + [기본 개념 정리](https://github.com/recordbuffer/TIL/tree/main/DB)
+    + DDL
     + DML
     + JOIN
     + SUBQUERY
