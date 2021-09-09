@@ -1,5 +1,3 @@
-Welcome to the TIL wiki!
-
 ## TIL ; Today I Learned
 꾸준히 성장하는 개발자가 되자 :sunglasses:
 <br><br>
