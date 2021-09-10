@@ -65,6 +65,10 @@
 
 + Servlet
   + [기본 Servlet 게시판 실습](https://github.com/recordbuffer/TIL/tree/main/Servlet/Servlet_board)
+  + [오픈 API 실습](https://github.com/recordbuffer/TIL/tree/main/Servlet/Api_Json)
+  + [FullCalendar API 실습](https://github.com/recordbuffer/TIL/tree/main/Servlet/FullCalendar_API)
+  + [알라딘 API 실습](https://github.com/recordbuffer/TIL/tree/main/Servlet/Aladin_API)
+  + [카카오 책 검색 API 실습](https://github.com/recordbuffer/TIL/tree/main/Servlet/KBook_API)
 
 + Spring
   + [기본 개념 정리](https://github.com/recordbuffer/TIL/tree/main/Spring)
