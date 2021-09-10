@@ -6,6 +6,13 @@
 + CS
   + Algorithm
 
++ Java
+  + [기본 개념](https://github.com/recordbuffer/TIL/tree/main/Java/Hello_Java)
+  + [객체](https://github.com/recordbuffer/TIL/tree/main/Java/Object)
+  + [배열](https://github.com/recordbuffer/TIL/tree/main/Java/Array)
+  + [제어문](https://github.com/recordbuffer/TIL/tree/main/Java/Flow_Control)
+  + [네트워크](https://github.com/recordbuffer/TIL/tree/main/Java/Networking)
+
 + DataBase
   + [기본 개념 정리](https://github.com/recordbuffer/TIL/tree/main/DB)
     + DDL
@@ -40,15 +47,33 @@
   + [기본 개념 정리](https://github.com/recordbuffer/TIL/tree/main/JQuery)
     + 작성법
     + 선택자
-    + Dom 탐색법
+    + DOM 탐색법
+
++ JavaScript
+  + [기본 개념 정리](https://github.com/recordbuffer/TIL/tree/main/JavaScript)
+    + 작성법
+    + 변수, 데이터 타입
+    + 객체
+    + 함수
+    + DOM 탐색법
+    + 데이터 처리
 
 + JSP
-+ Java
-+ JavaScript
-+ Kotlin
+  + [기본 JSP + JDBC 게시판 실습](https://github.com/recordbuffer/TIL/tree/main/JSP/board)
+  + [JSP + Mybatis 게시판 실습](https://github.com/recordbuffer/TIL/tree/main/JSP/board_Mybatis)
+  + [JSP + MVC패턴 + JDBC 게시판 실습](https://github.com/recordbuffer/TIL/tree/main/JSP/MVC_board)
+
 + Servlet
+  + [기본 Servlet 게시판 실습](https://github.com/recordbuffer/TIL/tree/main/Servlet/Servlet_board)
+
 + Spring
+  + [기본 개념 정리](https://github.com/recordbuffer/TIL/tree/main/Spring)
+  + [Spring 실습](https://github.com/recordbuffer/TIL/tree/main/Spring_STS)
+
 + Spring Boot
+
++ Kotlin
+
 + Git
 
 ***
