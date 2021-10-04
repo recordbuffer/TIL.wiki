@@ -22,6 +22,7 @@
     + GROUP BY
     + FUNCTION
     + VIEW
+  + [정보처리기사 + SQLD 복습](https://github.com/recordbuffer/TIL/blob/main/DB/Hello_DataBase.txt) 
 
 + JDBC
   + [JDBC Template](https://github.com/recordbuffer/TIL/blob/main/JDBC/JDBC/src/com/jdbc/JDBCTemplate.java)
