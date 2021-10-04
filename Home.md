@@ -75,8 +75,8 @@
   + [Spring 실습](https://github.com/recordbuffer/TIL/tree/main/Spring_STS)
 
 + Spring Boot
-  + [스프링부트 입문 강의 정리](https://github.com/recordbuffer/TIL/tree/main/Spring_Boot/hello-spring) 
-  + [스프링부트 실전 강의 정리](https://github.com/recordbuffer/TIL/tree/main/Spring_Boot/jpashop)
+  + [스프링부트 입문 강의 정리](https://github.com/recordbuffer/TIL/tree/main/Spring_Boot/hello-spring) > [🔗인프런 강의](https://inf.run/fC9R) 
+  + [스프링부트 실전 강의 정리](https://github.com/recordbuffer/TIL/tree/main/Spring_Boot/jpashop) > [🔗인프런 강의](https://inf.run/iDLH) 
   + [스프링부트 + JPA 게시판 실습](https://github.com/recordbuffer/TIL/tree/main/Spring_Boot/hello-springBoard)
 
 + Kotlin
